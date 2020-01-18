@@ -1,1 +1,1 @@
-Welcome to the centrifuge library wiki!
+Welcome to the Centrifuge library wiki!
